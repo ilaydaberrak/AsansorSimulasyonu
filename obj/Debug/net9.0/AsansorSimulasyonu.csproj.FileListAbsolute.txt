@@ -1,0 +1,15 @@
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\bin\Debug\net9.0\AsansorSimulasyonu.exe
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\bin\Debug\net9.0\AsansorSimulasyonu.deps.json
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\bin\Debug\net9.0\AsansorSimulasyonu.runtimeconfig.json
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\bin\Debug\net9.0\AsansorSimulasyonu.dll
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\bin\Debug\net9.0\AsansorSimulasyonu.pdb
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.sourcelink.json
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.dll
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\refint\AsansorSimulasyonu.dll
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.pdb
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\AsansorSimulasyonu.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\AsansorSimulasyonu\obj\Debug\net9.0\ref\AsansorSimulasyonu.dll
